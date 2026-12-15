@@ -14,12 +14,31 @@
       "details": {},
       "favorite": false,
       "mark": "",
-      "actors": [],
-      "directors": [],
+      "actors": [
+        "Anya Taylor-Joy",
+        "Lee Pace",
+        "Kate Winslet",
+        "Ian McKellen",
+        "Leo Woodall",
+        "Jamie Dornan",
+        "Elijah Wood",
+        "Andy Serkis",
+        "Sam Heughan",
+        "Lawrence Makoare"
+      ],
+      "directors": [
+        "Andy Serkis"
+      ],
       "studios": [
         "Warner Bros. Pictures"
       ],
-      "authors": [],
+      "authors": [
+        "Philippa Boyens",
+        "Phoebe Gittins",
+        "Peter Jackson",
+        "Arty Papageorgiou",
+        "J.R.R. Tolkien"
+      ],
       "title": "The Lord of the Rings: The Hunt for Gollum",
       "category": "movie",
       "status": "planned",
@@ -127,7 +146,7 @@
     },
     {
       "id": "umxir6c2uve2r",
-      "title": "Cyberpunk Stories",
+      "title": "Cyberpunk: Night City Stories",
       "category": "tv",
       "status": "planned",
       "rating": null,
@@ -148,7 +167,7 @@
           "releaseYear": 2027,
           "status": "planned",
           "droppedAtEpisode": null,
-          "poster": "",
+          "poster": "https://images.justwatch.com/poster/359084770/s332/season-1.jpg",
           "genre": "",
           "notes": "",
           "episodes": [],
@@ -29988,49 +30007,6 @@
       "manualDate": null
     },
     {
-      "id": "m543",
-      "title": "Dress up darling",
-      "category": "tv",
-      "status": "",
-      "rating": null,
-      "scale": 100,
-      "date": null,
-      "genre": "",
-      "notes": "",
-      "tags": [
-        "Anime"
-      ],
-      "favorite": false,
-      "poster": "https://a.storyblok.com/f/178900/1445x2048/a20ee753e8/9d240222be494c85486a67cff46c37011638622350_main.jpg/m/filters%3Aquality%2895%29format%28webp%29",
-      "source": [
-        "QUIE"
-      ],
-      "history": [],
-      "rewatches": 1,
-      "seasons": [],
-      "details": {},
-      "platform": "",
-      "gameType": "",
-      "mark": "",
-      "watchHistory": [],
-      "wishlist": true,
-      "startDate": null,
-      "endDate": null,
-      "bookFormat": "read",
-      "originalTags": [
-        "Черга"
-      ],
-      "manualScale": 100,
-      "releaseYear": null,
-      "posterSeason": null,
-      "posterSource": {
-        "provider": "Crunchyroll",
-        "source": "https://a.storyblok.com/f/178900/1445x2048/a20ee753e8/9d240222be494c85486a67cff46c37011638622350_main.jpg/m/filters%3Aquality%2895%29format%28webp%29",
-        "method": "Підібрано вручну за результатами вебпошуку",
-        "matchedTitle": "Dress up darling"
-      }
-    },
-    {
       "id": "m544",
       "title": "fractured",
       "category": "movie",
@@ -31063,63 +31039,6 @@
       "posterSeason": null,
       "manualRating": null,
       "manualDate": null
-    },
-    {
-      "id": "m565",
-      "title": "Friends",
-      "category": "tv",
-      "status": "",
-      "rating": null,
-      "scale": 100,
-      "date": null,
-      "genre": "",
-      "notes": "",
-      "tags": [],
-      "favorite": false,
-      "poster": "https://i5.walmartimages.com/seo/Friends-TV-Show-Poster-Print-The-Gang-Chilling-On-Couch-At-The-Central-Perk-Cafe-Poster-Poster-Strip-Set_50fad3fa-6a2b-4c59-95a1-b86196484e44.de08bb554a52877b590ce20530139c42.jpeg",
-      "source": [
-        "QUIE 0.5"
-      ],
-      "history": [],
-      "rewatches": 1,
-      "seasons": [
-        {
-          "name": "Сезон 1",
-          "rating": null,
-          "date": null,
-          "episodes": [],
-          "viewings": [],
-          "poster": "https://static.tvmaze.com/uploads/images/original_untouched/229/572675.jpg",
-          "posterSource": {
-            "url": "https://static.tvmaze.com/uploads/images/original_untouched/229/572675.jpg",
-            "provider": "TVmaze",
-            "source": "https://www.tvmaze.com/shows/431/friends",
-            "matchedTitle": "Friends",
-            "matchedYear": "1994"
-          },
-          "scale": 100
-        }
-      ],
-      "details": {},
-      "platform": "",
-      "gameType": "",
-      "mark": "",
-      "wishlist": true,
-      "startDate": null,
-      "endDate": null,
-      "bookFormat": "read",
-      "originalTags": [
-        "Черга (архів)"
-      ],
-      "manualScale": 100,
-      "releaseYear": null,
-      "posterSeason": null,
-      "posterSource": {
-        "provider": "Walmart",
-        "source": "https://i5.walmartimages.com/seo/Friends-TV-Show-Poster-Print-The-Gang-Chilling-On-Couch-At-The-Central-Perk-Cafe-Poster-Poster-Strip-Set_50fad3fa-6a2b-4c59-95a1-b86196484e44.de08bb554a52877b590ce20530139c42.jpeg",
-        "method": "Підібрано вручну за результатами вебпошуку",
-        "matchedTitle": "Friends"
-      }
     },
     {
       "id": "m566",
@@ -32610,8 +32529,8 @@
     }
   },
   "lastManualEdit": {
-    "at": "2026-12-15T05:07:35.071Z",
-    "kind": "Додано",
+    "at": "2026-12-15T05:31:08.800Z",
+    "kind": "Відредаговано",
     "title": "The Lord of the Rings: The Hunt for Gollum"
   }
 }
