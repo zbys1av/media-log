@@ -3,6 +3,47 @@
   "created": "2026-10-24",
   "records": [
     {
+      "id": "umxo8ps0smefw",
+      "source": [
+        "Додано вручну"
+      ],
+      "history": [],
+      "watchHistory": [],
+      "rewatches": 0,
+      "seasons": [],
+      "details": {},
+      "favorite": false,
+      "mark": "",
+      "actors": [],
+      "directors": [],
+      "studios": [
+        "Warner Bros. Pictures"
+      ],
+      "authors": [],
+      "title": "The Lord of the Rings: The Hunt for Gollum",
+      "category": "movie",
+      "status": "planned",
+      "releaseYear": 2027,
+      "posterSeason": null,
+      "date": null,
+      "startDate": null,
+      "endDate": null,
+      "bookFormat": "read",
+      "rating": null,
+      "scale": 100,
+      "genre": "Fantasy, Adventure",
+      "platform": "",
+      "gameType": "",
+      "tags": [],
+      "notes": "",
+      "poster": "https://m.media-amazon.com/images/M/MV5BY2Y5NGFjOTctZjk2My00NzQ3LWE3MDYtMDc4NzBhMTUzNjNjXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
+      "posterSource": null,
+      "wishlist": true,
+      "manualRating": null,
+      "manualScale": 100,
+      "manualDate": null
+    },
+    {
       "id": "umxir9xfa9hct",
       "source": [
         "Додано вручну"
@@ -81,7 +122,8 @@
           "Враження": 67
         },
         "date": "2026-12-11"
-      }
+      },
+      "originalTags": []
     },
     {
       "id": "umxir6c2uve2r",
@@ -111,7 +153,9 @@
           "notes": "",
           "episodes": [],
           "viewings": [],
-          "posterSource": null
+          "posterSource": null,
+          "rating": null,
+          "scale": 100
         }
       ],
       "details": {},
@@ -133,7 +177,18 @@
       "authors": [],
       "genre": "",
       "notes": "",
-      "actors": []
+      "actors": [],
+      "releaseYear": null,
+      "posterSeason": null,
+      "originalTags": [
+        "Netflix",
+        "Cyberpunk",
+        "Game",
+        "Cartoon",
+        "Anime"
+      ],
+      "manualScale": 100,
+      "bookFormat": "read"
     },
     {
       "id": "umwufmhtut4x1",
@@ -32555,8 +32610,8 @@
     }
   },
   "lastManualEdit": {
-    "at": "2026-12-11T09:03:47.046Z",
-    "kind": "Додано повторний перегляд сезону",
-    "title": "Кухня"
+    "at": "2026-12-15T05:07:35.071Z",
+    "kind": "Додано",
+    "title": "The Lord of the Rings: The Hunt for Gollum"
   }
 }
