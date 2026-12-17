@@ -3,6 +3,84 @@
   "created": "2026-10-24",
   "records": [
     {
+      "id": "umxryrvvu7vuz",
+      "source": [
+        "Додано вручну"
+      ],
+      "history": [],
+      "watchHistory": [],
+      "rewatches": 0,
+      "seasons": [],
+      "details": {},
+      "favorite": false,
+      "mark": "",
+      "actors": [
+        "Timothée Chalamet",
+        "Zendaya",
+        "Jason Momoa",
+        "Florence Pugh",
+        "Anya Taylor-Joy",
+        "Robert Pattinson",
+        "Javier Bardem",
+        "Isaach De Bankolé",
+        "Charlotte Rampling",
+        "Rebecca Ferguson",
+        "Ida Brooke",
+        "Nakoa-Wolf Momoa",
+        "Hassam Ghancy",
+        "Oscar Isaac",
+        "Christopher Walken",
+        "Rebecca Calder",
+        "Yaseen Aroussi",
+        "Mehdi Meskar",
+        "Diyar Bozkurt",
+        "Adda Senani"
+      ],
+      "directors": [
+        "Denis Villeneuve"
+      ],
+      "studios": [
+        "Legendary Pictures",
+        "Warner Bros. Pictures"
+      ],
+      "authors": [
+        "Denis Villeneuve",
+        "Brian K. Vaughan",
+        "Frank Herbert"
+      ],
+      "title": "Dune: Part Three",
+      "category": "movie",
+      "status": "done",
+      "releaseYear": 2026,
+      "posterSeason": null,
+      "date": "2026-12-17",
+      "startDate": null,
+      "endDate": null,
+      "bookFormat": "read",
+      "rating": 77,
+      "scale": 100,
+      "genre": "Sci-fi, Adventure",
+      "platform": "",
+      "gameType": "",
+      "tags": [],
+      "notes": "",
+      "poster": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQEU4wi49wPvbr4KQw-mSjtumy65stT86KD7xMh9TtU7Q&s=10",
+      "posterSource": null,
+      "wishlist": false,
+      "manualRating": 77,
+      "manualScale": 100,
+      "manualDate": "2026-12-17",
+      "rubric": {
+        "method": "3 критерії · зважене середнє",
+        "scores": {
+          "Історія й персонажі": 68,
+          "Реалізація": 95,
+          "Враження": 70
+        },
+        "date": "2026-12-17"
+      }
+    },
+    {
       "id": "umxo8ps0smefw",
       "source": [
         "Додано вручну"
@@ -60,7 +138,8 @@
       "wishlist": true,
       "manualRating": null,
       "manualScale": 100,
-      "manualDate": null
+      "manualDate": null,
+      "originalTags": []
     },
     {
       "id": "umxir9xfa9hct",
@@ -32529,8 +32608,8 @@
     }
   },
   "lastManualEdit": {
-    "at": "2026-12-15T05:31:08.800Z",
-    "kind": "Відредаговано",
-    "title": "The Lord of the Rings: The Hunt for Gollum"
+    "at": "2026-12-17T19:41:11.863Z",
+    "kind": "Оновлено оцінку",
+    "title": "Dune: Part Three"
   }
 }
