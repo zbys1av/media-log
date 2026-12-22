@@ -52,7 +52,7 @@ window.createMediaAtlas = function ({getRecords, openRecord, onPredictionReady})
     if(b.hasAttribute('data-atlas-reset')){Object.assign(state,{category:'all',scope:'all',minimum:0,query:''});root.querySelectorAll('[data-control]').forEach(el=>{if(el.dataset.control in state)el.value=state[el.dataset.control];});clearSelection();draw();return;}
     if(b.dataset.relation){state.relation=b.dataset.relation;clearSelection();draw();return;}
     if(b.dataset.node){selectNode(b.dataset.node);return;}
-    if(b.dataset.openRecord){openRecord(b.dataset.openRecord,b.dataset.openSeason===undefined?-1:Number(b.dataset.openSeason));return;}
+    if(b.dataset.openRecord){openRecord(b.dataset.openRecord,b.dataset.openSeason===undefined?-1:Number(b.dataset.openSeason));if(b.closest('.atlas-queue-card')){document.querySelector('#modalRoot [data-action="detailtab"][data-tab="more"]')?.click();document.querySelector('#modalRoot .atlas-prediction-detail')?.setAttribute('open','');}return;}
     if(b.dataset.zoom){if(b.dataset.zoom==='reset')view={x:0,y:0,k:1};else zoom(b.dataset.zoom==='in'?1.25:.8);transform();return;}
     if(b.dataset.group){const group=(state.groupData||[])[Number(b.dataset.group)];if(group)select(group.name,group.items,`${M.categories[group.category]||'Усі типи'} · ${group.count} творів · ${group.rated} оцінено`);return;}
     if(b.dataset.pair){const cell=state.pairData?.[Number(b.dataset.pair)];if(cell)select(cell.a+' + '+cell.b,cell.items,'Твори з обома жанрами. Кожна картка врахована один раз.');return;}
