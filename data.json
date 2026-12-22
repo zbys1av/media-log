@@ -8,8 +8,27 @@
         "Додано вручну"
       ],
       "history": [],
-      "watchHistory": [],
-      "rewatches": 0,
+      "watchHistory": [
+        {
+          "id": "umxyoj6d9q6zh",
+          "date": "2026-12-17",
+          "rating": 77,
+          "scale": 100,
+          "note": "",
+          "source": "Вручну",
+          "estimated": false,
+          "rubric": {
+            "method": "3 критерії · зважене середнє",
+            "scores": {
+              "Історія й персонажі": 68,
+              "Реалізація": 95,
+              "Враження": 70
+            },
+            "date": "2026-12-22"
+          }
+        }
+      ],
+      "rewatches": 1,
       "seasons": [],
       "details": {},
       "favorite": false,
@@ -78,7 +97,8 @@
           "Враження": 70
         },
         "date": "2026-12-17"
-      }
+      },
+      "originalTags": []
     },
     {
       "id": "umxo8ps0smefw",
@@ -147,8 +167,27 @@
         "Додано вручну"
       ],
       "history": [],
-      "watchHistory": [],
-      "rewatches": 0,
+      "watchHistory": [
+        {
+          "id": "umxypm8kexx6p",
+          "date": "2026-12-03",
+          "rating": 69,
+          "scale": 100,
+          "note": "",
+          "source": "Вручну",
+          "estimated": false,
+          "rubric": {
+            "method": "3 критерії · зважене середнє",
+            "scores": {
+              "Історія й персонажі": 63,
+              "Реалізація": 80,
+              "Враження": 67
+            },
+            "date": "2026-12-22"
+          }
+        }
+      ],
+      "rewatches": 1,
       "seasons": [],
       "details": {},
       "favorite": false,
@@ -370,8 +409,27 @@
         "Додано вручну"
       ],
       "history": [],
-      "watchHistory": [],
-      "rewatches": 0,
+      "watchHistory": [
+        {
+          "id": "umxypnqkordao",
+          "date": "2026-11-23",
+          "rating": 70,
+          "scale": 100,
+          "note": "",
+          "source": "Вручну",
+          "estimated": false,
+          "rubric": {
+            "method": "3 критерії · зважене середнє",
+            "scores": {
+              "Історія й персонажі": 57,
+              "Реалізація": 85,
+              "Враження": 71
+            },
+            "date": "2026-12-22"
+          }
+        }
+      ],
+      "rewatches": 1,
       "seasons": [],
       "details": {},
       "favorite": false,
@@ -32608,8 +32666,8 @@
     }
   },
   "lastManualEdit": {
-    "at": "2026-12-17T19:41:11.863Z",
+    "at": "2026-12-22T12:59:50.411Z",
     "kind": "Оновлено оцінку",
-    "title": "Dune: Part Three"
+    "title": "Ebenezer"
   }
 }
