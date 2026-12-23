@@ -3,6 +3,208 @@
   "created": "2026-10-24",
   "records": [
     {
+      "id": "umxzydjirepsx",
+      "title": "Secret Level",
+      "category": "tv",
+      "status": "planned",
+      "rating": null,
+      "scale": 100,
+      "source": [
+        "Додано вручну"
+      ],
+      "history": [],
+      "watchHistory": [],
+      "rewatches": 0,
+      "seasons": [
+        {
+          "directors": [
+            "Tim Miller"
+          ],
+          "studios": [
+            "Blur Studio",
+            "Amazon Prime Video"
+          ],
+          "authors": [],
+          "actors": [],
+          "name": "Season 1",
+          "releaseYear": 2024,
+          "status": "planned",
+          "droppedAtEpisode": null,
+          "poster": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTmCNfbIlhljYL4iyxXXeiEN7Wn6G0uLSAQU6ZQiqgTkg&s=10",
+          "genre": "sci-fi, fantasy",
+          "notes": "",
+          "episodes": [],
+          "viewings": [],
+          "posterSource": null
+        },
+        {
+          "directors": [],
+          "studios": [],
+          "authors": [],
+          "actors": [],
+          "name": "Season 2",
+          "releaseYear": 2027,
+          "status": "planned",
+          "droppedAtEpisode": null,
+          "poster": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRuKDHYYyQuHOuDfx47PINvO324-BQGANGejimawwL21A&s=10",
+          "genre": "",
+          "notes": "",
+          "episodes": [],
+          "viewings": [],
+          "posterSource": null
+        }
+      ],
+      "details": {},
+      "tags": [
+        "Amazon"
+      ],
+      "favorite": false,
+      "wishlist": true,
+      "poster": "",
+      "date": null,
+      "startDate": null,
+      "endDate": null,
+      "directors": [],
+      "studios": [],
+      "authors": [],
+      "genre": "",
+      "notes": "",
+      "actors": []
+    },
+    {
+      "id": "umxzy4duz05f6",
+      "source": [
+        "Додано вручну"
+      ],
+      "history": [],
+      "watchHistory": [],
+      "rewatches": 0,
+      "seasons": [],
+      "details": {},
+      "favorite": false,
+      "mark": "",
+      "actors": [],
+      "directors": [],
+      "studios": [],
+      "authors": [],
+      "title": "The Hunger Games: Sunrise on the Reaping",
+      "category": "movie",
+      "status": "planned",
+      "releaseYear": 2026,
+      "posterSeason": null,
+      "date": null,
+      "startDate": null,
+      "endDate": null,
+      "bookFormat": "read",
+      "rating": null,
+      "scale": 100,
+      "genre": "Action, Adventure",
+      "platform": "",
+      "gameType": "",
+      "tags": [],
+      "notes": "",
+      "poster": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcREu-nDAYfoo-GaVycD8mi1j-TfMuEJ_bBd51shk908QA&s=10",
+      "posterSource": null,
+      "wishlist": true,
+      "manualRating": null,
+      "manualScale": 100,
+      "manualDate": null
+    },
+    {
+      "id": "umxzy0yfl2080",
+      "source": [
+        "Додано вручну"
+      ],
+      "history": [],
+      "watchHistory": [],
+      "rewatches": 0,
+      "seasons": [],
+      "details": {},
+      "favorite": false,
+      "mark": "",
+      "actors": [],
+      "directors": [],
+      "studios": [],
+      "authors": [],
+      "title": "Clayface",
+      "category": "movie",
+      "status": "planned",
+      "releaseYear": 2026,
+      "posterSeason": null,
+      "date": null,
+      "startDate": null,
+      "endDate": null,
+      "bookFormat": "read",
+      "rating": null,
+      "scale": 100,
+      "genre": "Horror",
+      "platform": "",
+      "gameType": "",
+      "tags": [],
+      "notes": "",
+      "poster": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQsE_JvfPwlLtvzTgwxA-6pubRaqA9Db-EO898yyS-YVQ&s=10",
+      "posterSource": null,
+      "wishlist": true,
+      "manualRating": null,
+      "manualScale": 100,
+      "manualDate": null
+    },
+    {
+      "id": "umxzxv200qyin",
+      "source": [
+        "Додано вручну"
+      ],
+      "history": [],
+      "watchHistory": [],
+      "rewatches": 0,
+      "seasons": [],
+      "details": {},
+      "favorite": false,
+      "mark": "",
+      "actors": [
+        "Amanda Seyfried",
+        "Christopher Abbott",
+        "Nathan Fielder",
+        "Gary Wilmes",
+        "Phillip Andre Botello",
+        "Nick Choksi",
+        "Lance Oppenheim",
+        "Billy Evans",
+        "Elizabeth Holmes",
+        "Anna Campbell"
+      ],
+      "directors": [
+        "Nathan Fielder",
+        "Lance Oppenheim"
+      ],
+      "studios": [
+        "A24"
+      ],
+      "authors": [],
+      "title": "You Can See Everything",
+      "category": "movie",
+      "status": "planned",
+      "releaseYear": 2026,
+      "posterSeason": null,
+      "date": null,
+      "startDate": null,
+      "endDate": null,
+      "bookFormat": "read",
+      "rating": null,
+      "scale": 100,
+      "genre": "Documentary",
+      "platform": "",
+      "gameType": "",
+      "tags": [],
+      "notes": "",
+      "poster": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTuzHAQVoRybHItX79gvvgaTvBcGhBjNH2YoPUMO54rGA&s=10",
+      "posterSource": null,
+      "wishlist": true,
+      "manualRating": null,
+      "manualScale": 100,
+      "manualDate": null
+    },
+    {
       "id": "umxryrvvu7vuz",
       "source": [
         "Додано вручну"
@@ -30182,29 +30384,38 @@
     },
     {
       "id": "m545",
-      "title": "sicario",
+      "title": "Sicario",
       "category": "movie",
       "status": "",
       "rating": null,
       "scale": 100,
-      "date": null,
-      "genre": "",
+      "date": "2026-10-15",
+      "genre": "Crime, Action",
       "notes": "",
       "tags": [],
       "favorite": false,
-      "poster": "",
+      "poster": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxALs172_-tssPxVRa7oIdmA_-CXpTg4_PtXu1WBeJzw&s=10",
       "source": [
         "QUIE"
       ],
       "history": [],
-      "rewatches": 0,
+      "rewatches": 1,
       "seasons": [],
       "details": {},
       "platform": "",
       "gameType": "",
       "mark": "",
-      "watchHistory": [],
-      "wishlist": true,
+      "watchHistory": [
+        {
+          "id": "umxzybaztpj0u",
+          "date": "2026-10-15",
+          "rating": null,
+          "scale": 100,
+          "note": "",
+          "source": "Вручну"
+        }
+      ],
+      "wishlist": false,
       "startDate": null,
       "endDate": null,
       "bookFormat": "read",
@@ -30212,10 +30423,15 @@
         "Черга"
       ],
       "manualScale": 100,
-      "releaseYear": null,
+      "releaseYear": 2015,
       "posterSeason": null,
       "manualRating": null,
-      "manualDate": null
+      "manualDate": "2026-10-15",
+      "actors": [],
+      "directors": [],
+      "studios": [],
+      "authors": [],
+      "posterSource": null
     },
     {
       "id": "m546",
@@ -31306,7 +31522,7 @@
       "notes": "",
       "tags": [],
       "favorite": false,
-      "poster": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Gladiators_from_the_Zliten_mosaic_3.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "poster": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTbwB5zd0E--gDVGFgc0fys0I56ITel6y2z1L4F6XaNQ&s=10",
       "source": [
         "QUIE 0.5"
       ],
@@ -31330,13 +31546,11 @@
       "posterSeason": null,
       "manualRating": null,
       "manualDate": null,
-      "posterSource": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Gladiators_from_the_Zliten_mosaic_3.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-        "provider": "Wikipedia",
-        "source": "https://en.wikipedia.org/wiki/Gladiator",
-        "matchedTitle": "Gladiator",
-        "matchedYear": null
-      }
+      "posterSource": null,
+      "actors": [],
+      "directors": [],
+      "studios": [],
+      "authors": []
     },
     {
       "id": "m571",
@@ -32620,6 +32834,14 @@
         "categories": [
           "tv"
         ]
+      },
+      {
+        "name": "Amazon",
+        "color": "#a5b4c7",
+        "group": "custom",
+        "categories": [
+          "tv"
+        ]
       }
     ],
     "moods": [
@@ -32666,8 +32888,8 @@
     }
   },
   "lastManualEdit": {
-    "at": "2026-12-22T12:59:50.411Z",
-    "kind": "Оновлено оцінку",
-    "title": "Ebenezer"
+    "at": "2026-12-23T09:56:37.877Z",
+    "kind": "Відредаговано сезон",
+    "title": "Secret Level"
   }
 }
