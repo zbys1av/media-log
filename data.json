@@ -3,6 +3,113 @@
   "created": "2026-10-24",
   "records": [
     {
+      "id": "umy8ijksv32l5",
+      "source": [
+        "Додано вручну"
+      ],
+      "history": [],
+      "watchHistory": [],
+      "rewatches": 0,
+      "seasons": [],
+      "details": {},
+      "favorite": false,
+      "mark": "",
+      "title": "Dune",
+      "category": "book",
+      "status": "reading",
+      "releaseYear": 1965,
+      "posterSeason": null,
+      "date": "2026-12-25",
+      "startDate": "2026-12-25",
+      "endDate": null,
+      "bookFormat": "audio",
+      "rating": null,
+      "scale": 100,
+      "genre": "Novel, Science fiction, Fantasy Fiction, Adventure fiction, Military science fiction, Conspiracy fiction, Planetary romance",
+      "creator": "Frank Herbert",
+      "platform": "",
+      "gameType": "",
+      "tags": [],
+      "notes": "",
+      "poster": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSaZFOcQbXNhAr33d4Im5j36Mq4Nr9esyz8QdZQuIXyhg&s",
+      "posterSource": null,
+      "wishlist": false,
+      "bookEvents": [
+        {
+          "id": "umy8ijksv6p7b",
+          "date": "2026-12-25",
+          "startDate": "2026-12-25",
+          "endDate": null,
+          "rating": null,
+          "scale": 100,
+          "note": "",
+          "source": "Перше внесення"
+        }
+      ],
+      "bookHistoryInitialized": true
+    },
+    {
+      "id": "umy8icleu5tpf",
+      "title": "Friends",
+      "category": "tv",
+      "status": "",
+      "rating": null,
+      "scale": 100,
+      "source": [
+        "Додано вручну"
+      ],
+      "history": [],
+      "watchHistory": [],
+      "rewatches": 0,
+      "seasons": [
+        {
+          "directors": [],
+          "studios": [],
+          "authors": [],
+          "actors": [],
+          "name": "Season 1",
+          "releaseYear": 1994,
+          "status": "watching",
+          "droppedAtEpisode": null,
+          "poster": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZ2bOJVl9b_CfqrBlVsKgUrnG-Q29100pn6YzIPCDL-A&s=10",
+          "genre": "",
+          "notes": "",
+          "episodes": [],
+          "viewings": [
+            {
+              "id": "umy8ifw0102ae",
+              "startDate": "2026-12-28",
+              "endDate": "2026-12-28",
+              "date": "2026-12-28",
+              "rating": null,
+              "scale": 100,
+              "note": "",
+              "source": "Повторний перегляд"
+            }
+          ],
+          "posterSource": null,
+          "rating": null,
+          "startDate": "2026-12-28",
+          "endDate": "2026-12-28",
+          "date": "2026-12-28"
+        }
+      ],
+      "details": {},
+      "tags": [],
+      "favorite": false,
+      "wishlist": false,
+      "poster": "",
+      "date": "2026-12-28",
+      "startDate": null,
+      "endDate": null,
+      "directors": [],
+      "studios": [],
+      "authors": [],
+      "genre": "",
+      "notes": "",
+      "actors": []
+    },
+    {
       "id": "umxzydjirepsx",
       "title": "Secret Level",
       "category": "tv",
@@ -35,7 +142,9 @@
           "notes": "",
           "episodes": [],
           "viewings": [],
-          "posterSource": null
+          "posterSource": null,
+          "rating": null,
+          "scale": 100
         },
         {
           "directors": [],
@@ -51,7 +160,9 @@
           "notes": "",
           "episodes": [],
           "viewings": [],
-          "posterSource": null
+          "posterSource": null,
+          "rating": null,
+          "scale": 100
         }
       ],
       "details": {},
@@ -69,7 +180,14 @@
       "authors": [],
       "genre": "",
       "notes": "",
-      "actors": []
+      "actors": [],
+      "releaseYear": null,
+      "posterSeason": null,
+      "originalTags": [
+        "Amazon"
+      ],
+      "manualScale": 100,
+      "bookFormat": "read"
     },
     {
       "id": "umxzy4duz05f6",
@@ -108,7 +226,8 @@
       "wishlist": true,
       "manualRating": null,
       "manualScale": 100,
-      "manualDate": null
+      "manualDate": null,
+      "originalTags": []
     },
     {
       "id": "umxzy0yfl2080",
@@ -147,7 +266,8 @@
       "wishlist": true,
       "manualRating": null,
       "manualScale": 100,
-      "manualDate": null
+      "manualDate": null,
+      "originalTags": []
     },
     {
       "id": "umxzxv200qyin",
@@ -202,7 +322,8 @@
       "wishlist": true,
       "manualRating": null,
       "manualScale": 100,
-      "manualDate": null
+      "manualDate": null,
+      "originalTags": []
     },
     {
       "id": "umxryrvvu7vuz",
@@ -2224,8 +2345,8 @@
         },
         {
           "name": "Сезон 6",
-          "releaseYear": null,
-          "status": "watching",
+          "releaseYear": 2015,
+          "status": "done",
           "droppedAtEpisode": null,
           "poster": "https://static.tvmaze.com/uploads/images/original_untouched/277/692973.jpg",
           "genre": "",
@@ -2235,12 +2356,21 @@
             {
               "id": "umxire4iufh8z",
               "startDate": "2026-12-10",
-              "endDate": null,
-              "date": "2026-12-10",
-              "rating": null,
+              "endDate": "2026-12-28",
+              "date": "2026-12-28",
+              "rating": 71,
               "scale": 100,
               "note": "",
-              "source": "Повторний перегляд"
+              "source": "Повторний перегляд",
+              "rubric": {
+                "method": "3 критерії · зважене середнє",
+                "scores": {
+                  "Історія": 75,
+                  "Персонажі": 70,
+                  "Захоплення": 68
+                },
+                "date": "2026-12-29"
+              }
             }
           ],
           "posterSource": {
@@ -2251,14 +2381,23 @@
             "matchedYear": "2012"
           },
           "scale": 100,
-          "rating": null,
+          "rating": 71,
           "directors": [],
           "studios": [],
           "authors": [],
           "actors": [],
           "startDate": "2026-12-10",
-          "endDate": "2026-12-10",
-          "date": "2026-12-10"
+          "endDate": "2026-12-28",
+          "date": "2026-12-28",
+          "rubric": {
+            "method": "3 критерії · зважене середнє",
+            "scores": {
+              "Історія": 75,
+              "Персонажі": 70,
+              "Захоплення": 68
+            },
+            "date": "2026-12-29"
+          }
         }
       ],
       "details": {},
@@ -2268,7 +2407,7 @@
       "favorite": false,
       "wishlist": false,
       "poster": "https://static.tvmaze.com/uploads/images/original_untouched/17/44266.jpg",
-      "date": "2026-12-10",
+      "date": "2026-12-28",
       "startDate": null,
       "endDate": null,
       "posterSource": {
@@ -32888,8 +33027,8 @@
     }
   },
   "lastManualEdit": {
-    "at": "2026-12-23T09:56:37.877Z",
-    "kind": "Відредаговано сезон",
-    "title": "Secret Level"
+    "at": "2026-12-29T09:38:05.455Z",
+    "kind": "Додано",
+    "title": "Dune"
   }
 }
